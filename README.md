@@ -1,6 +1,5 @@
-<p align="center">
-  
 
+  
 
 <div align="center">
 
