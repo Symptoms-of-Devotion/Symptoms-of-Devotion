@@ -12,6 +12,8 @@
 
 [STRAWPAGE-WIP](https://drkits-clinic.straw.page)
 
+note, once this strawpage is complete, I will begin to make a more accessible version.
+
 [tree](https://colormytree.me/2026/01M8PPJT272W2Q164VCWB2R98F)
 
 ill make this b pretty soon
